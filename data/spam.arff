@@ -1,0 +1,16 @@
+@relation spam_emails
+
+@attribute text string
+@attribute class {spam, ham}
+
+@data
+'Congratulations! You have won a free prize. Claim now.',spam
+'URGENT: Your account requires immediate attention. Click here.',spam
+'Free vacation offer, limited time only. Dont miss out.',spam
+'Winner! You are selected for a special gift card.',spam
+'Viagra for sale, cheap and effective. Order today.',spam
+'Hi Bob, here is the report you requested for the meeting.',ham
+'Reminder: Team meeting scheduled for tomorrow at 10 AM.',ham
+'Can you please review the attached document? Thanks, Alice.',ham
+'Project update and next steps for the Q3 release.',ham
+'See you at the dinner party on Friday. Let me know if you can make it.',ham
